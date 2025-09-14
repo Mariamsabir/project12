@@ -1,0 +1,618 @@
+
+
+
+
+
+
+
+
+
+
+
+
+.first-layout{
+border-bottom: 2px solid rgb(173, 161, 161);
+border-top: 0px;
+border-left: 0px;
+border-right: 0px;
+box-shadow: 0px 10px 10px rgb(206, 201, 201);
+}
+
+.logo-img{
+    width: 250px;
+    margin-right: 400px;
+  padding-left: 50px;
+    border-right: 1px solid grey;
+    /* margin-left: -10px; */
+}
+.navbar{
+
+}
+
+
+
+
+ul{
+   
+    color: white;
+}
+a{
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    
+}
+.li-position{
+    display: inline-block;
+}
+.anker-navbar:hover{
+color: rgb(11, 104, 70);
+font-size: 20px;
+}
+.links-set{
+    position: absolute;
+    left: 500px;
+   top: 30px;
+   font-size: 20px;
+   text-transform: capitalize;
+   padding-left: 1px;
+}
+
+/* 1sr para img */
+
+h2{
+color: rgb(12, 92, 81);
+
+}
+.only-para{
+    position: absolute;
+border: none;
+width: 500px;
+text-align: left;
+margin-left: 60px;
+margin-top: 90px;
+font-size: 20px;
+color: grey;
+}
+.-img{
+width: 450px;
+margin-left: 760px;
+margin-top: 90px;
+
+
+}
+
+/* 1st para img end */
+/* 2nd para img */
+
+
+.dusri-img>img{
+margin-top: -300px;
+margin-left: 20px;
+}
+
+
+.dusra-para{
+    border: none;
+    font-size: 20px;
+margin-left: 600px;
+margin-top: 200px;
+color: grey;
+}
+
+/* 2nd para img end */
+
+
+/* 2nd layout start */
+.sir-intro>img{
+width: 200px;
+margin: 70px;
+text-align: center;
+margin-left: 600px;
+border-radius: 50%;
+}
+
+h1{
+    color: rgb(9, 85, 50);
+    text-align: center;
+font-size:xx-large ;
+font-family:Verdana, Geneva, Tahoma, sans-serif ;
+}
+.sir-intro>p{
+    color: grey;
+    text-align: center;
+    margin-left: 400px;
+    margin-right: 400px;
+font-size: 20px;
+
+}
+
+.second-layout{
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+
+box-shadow: 0px 10px 10px grey;
+
+
+
+
+}
+
+/* 2nd layout end */
+
+/* 3rd layout start */
+
+.ceremony-img1{
+    width: 300px;
+position: absolute;
+left: 100px;
+top: 2870px;
+
+
+}
+.ceremony-img2{
+width: 300px;
+height: 228px;
+position: absolute;
+left: 400px;
+top: 2870px;
+
+
+}
+.ceremony-img3{
+    width: 600px;
+    height: 400px;
+position: absolute;
+left: 700px;
+top:2870px;
+
+
+}
+
+.ceremony-img4{
+    width: 600px;
+    height: ;
+position: absolute;
+left: 100px;
+top: 3100px;
+
+
+
+}
+
+.ceremony-img5{
+    width: 260px;
+    height: 226px;
+position: absolute;
+left: 702px;
+top: 3275px;
+}
+
+.ceremony-img6{
+    width: 338px;
+    height:226px ;
+position: absolute;
+left: 965px;
+top: 3275px;
+
+}
+
+.images{
+    /* border: 1px solid black; */
+    /* height: 650px; */
+    /* padding: 100px; */
+    /* margin: auto; */
+/* padding-left: 30px; */
+}
+
+/* 3rd layout end */
+
+/* 4rth layout start */
+.form>h5{
+    color: grey;
+    font-size: 20px;
+}
+.form{
+    border: none;
+    position: absolute;
+left: 450px;
+top: 3600px;
+color: grey;
+padding-bottom: 1px;
+padding-top: 1px;
+padding-left: 20px;
+padding-right: 15px;
+width: 400px;
+box-shadow: 0px 6px 10px grey ;
+}
+
+.submit-but{
+    background-color: rgb(6, 75, 54);
+width: 300px;
+padding-left: 160px;
+padding-right: 220px;
+padding-top: 5px;
+padding-bottom: 5px;
+margin-left: 0px;
+cursor: pointer;
+border: none;
+}
+.submit-but:hover{
+    color: rgb(6, 75, 54);
+    background-color: aliceblue;
+}
+input{
+    width: 366px;
+    color: grey;
+}
+
+
+
+
+
+
+
+
+/* 4rth layout end */
+/* 5th layout start */
+
+
+
+
+
+#fifth-layout{
+ 
+    padding-top: 20px;
+
+}
+#fifth-layout>img{
+position: absolute;
+left: 200px;
+top: 4140px;
+
+}
+.company>a{
+    text-decoration: none;
+color: rgb(12, 131, 61);
+}
+.company>a:hover{
+    color: rgb(39, 37, 37);
+}
+
+
+
+
+
+
+
+.company{
+    position: absolute;
+left: 600px;
+top: 4050px;
+}
+.company>h5{
+    color: rgb(75, 73, 73);
+}
+
+
+.contact>a{
+    color: rgb(12, 131, 61);
+}
+.contact{
+    
+    position: absolute;
+left: 1000px;
+top: 4050px;
+}
+
+.contact>a:hover{
+    color: rgb(39, 37, 37);
+}
+#fifth-layout>p{
+    color: grey;
+position: absolute;
+left: 200px;
+top: 4250px;
+}
+.contact>h5{
+    color: rgb(75, 72, 72);
+}
+
+#first-one{
+    position: absolute;
+left: 1190px;
+top: 4259px;
+color: rgb(104, 101, 101);
+cursor: pointer;
+}
+
+#first-two{
+    position: absolute;
+left: 1220px;
+top: 4259px;
+color: rgb(104, 101, 101);
+cursor: pointer;
+}
+#first-three{
+    position: absolute;
+left: 1250px;
+top: 4259px;
+color: rgb(104, 101, 101);
+
+cursor: pointer;
+}
+
+/* 5th layout end */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* cards layout */
+
+
+
+#pic-info{
+margin: 200px;
+}
+
+
+
+.img-1{
+    /* margin-left: -250px; */
+}
+.img-2{
+/* position: absolute;
+left: 450px;
+top: 1939px;
+width: 300px;
+height: 200px; */
+
+}
+.img-3{
+/* position: absolute;
+left:800px;
+top: 1950px; */
+    /* margin-left: -250px; */
+
+}
+/* .img-4{
+    position: absolute;
+left: 350px;
+top: 2290px;
+
+} */
+
+/* .img-5{
+    position: absolute;
+left: 700px;
+top: 2290px;
+
+} */
+
+.second-layout{
+    
+border-bottom: 2px solid rgb(173, 161, 161);
+border-top: 0px;
+border-left: 0px;
+border-right: 0px;
+margin-bottom: 10px;
+}
+.courses-1{
+    /* margin-left: -80px; */
+
+
+}
+/* .courses-2{
+
+    margin-left: 300px;
+    margin-top: -35px;
+} */
+
+/* .courses-3{
+    
+    margin-left: 700px;
+    margin-top: -30px;
+} */
+
+/* .courses-4{
+      margin-left: 200px;
+    margin-top: 200px;
+} */
+/* 
+.courses-5{
+    
+      margin-left: 600px;
+    margin-top: -10px;
+} */
+
+#pic-info{
+    display: inline-block;
+}
+/* .div-img1:hover{
+ transform: translateY(-30px);
+box-shadow: 10px 10px 10px grey;
+}
+.img-5:hover{
+ transform: translateY(-30px);
+}
+.img-2:hover{
+ transform: translateY(-30px);
+}
+.img-3:hover{
+ transform: translateY(-30px);
+}
+.img-4:hover{
+ transform: translateY(-30px);
+} */
+
+.second-layout{
+    /* border-bottom: 2px solid grey; */
+border: none;
+}
+
+/* cards layout */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* cards section */
+.div-img1{
+    /* background-color: aquamarine; */
+    width: 300px;
+    margin-left: -40px;
+    height: 250px;
+    transition: 0.7s ease;
+}
+
+.img-1{
+margin-top: ;
+margin-left: 10px;
+width: 280px;
+height: 180px;
+}
+.courses-1{
+    margin-left: 10px;
+
+}
+
+.div-img2{
+    /* background-color: aquamarine; */
+    width: 300px;
+    margin-left: 289px;
+    height: 250px;
+    margin-top: -249px;
+     transition: 0.7s ease;
+}
+.courses-2{
+    margin-left: 15px;
+margin-top: 20px;
+}
+
+
+
+.img-2{
+margin-top: ;
+margin-left: 10px;
+width: 280px;
+height: 180px;
+}
+
+.div-img3{
+    /* background-color: aquamarine; */
+    width: 300px;
+    margin-left: 620px;
+    height: 250px;
+    margin-top: -249px;
+     transition: 0.7s ease;
+}
+
+
+
+
+
+.courses-3{
+    
+    margin-left: 15px;
+    margin-top: 20px;
+}
+
+
+.img-3{
+/* margin-top:;
+margin-left: -350px; */
+margin-left: 10px;
+width: 280px;
+height: 180px;
+}
+
+
+.div-img4{
+    /* background-color: aquamarine; */
+    width: 300px;
+    margin-left: 100px;
+    height: 250px;
+    margin-top: 50px;
+     transition: 0.7s ease;
+}
+
+.courses-4{
+ margin-left: 15px;
+    margin-top: 20px;
+}
+
+
+.img-4{
+margin-left: 10px;
+width: 280px;
+height: 180px;
+}
+
+
+
+
+
+.div-img5{
+    /* background-color: aquamarine; */
+    width: 300px;
+    margin-left: 450px;
+    height: 250px;
+    margin-top: -250px;
+     transition: 0.7s ease;
+}
+
+.courses-5{
+ margin-left: 15px;
+    margin-top: 20px;
+}
+
+
+.img-5{
+margin-left: 10px;
+width: 280px;
+height: 180px;
+}
+
+
+.card:hover{
+   box-shadow: 10px 10px 10px grey;
+   border-radius: 20px;
+   transform: scale(1.1);
+}
+/* cards section */
+
+
+
+
+
+
+
+
+
